@@ -54,7 +54,7 @@ Proyecto web que combina contenido educativo, objetos 3D e interacción mediante
 Interfaz con gestión de visitantes, documentos y estados de autorización, conectada a Supabase.
 
 **Tecnologías:** React · TypeScript · Vite · Supabase · PostgreSQL  
-**Alcance:** prototipo en evolución. Los controles de autorización requieren validación y endurecimiento antes de un uso real.
+**Alcance:** prototipo en evolución para explorar flujos de visitantes, documentación y permisos.
 
 ## Tecnologías presentes en estos proyectos
 
